@@ -2,7 +2,7 @@
 // 1240 settled bets across 6 round(s)
 
 export const PROP_RECORD = {
-  "generatedAt": "2026-12-17T13:40:13.011Z",
+  "generatedAt": "2026-12-18T07:59:32.924Z",
   "totals": {
     "markets": 663,
     "players": 52,
